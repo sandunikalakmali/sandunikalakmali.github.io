@@ -465,6 +465,10 @@
 .dark .membership-grid article { border-color: #3f3f46; background: rgb(24 24 27 / .65); }
 .membership-grid h3 { margin: 0 0 .35rem; font-size: 1.05rem; }
 .membership-grid p { margin: .25rem 0; font-size: .94rem; }
+.membership-grid article { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); align-items: start; gap: .85rem; }
+.membership-grid .membership-logo { display: block; width: 3.5rem; height: 3.5rem; object-fit: contain; margin: 0; }
+.about-biography > p { margin-block: 0; }
+.about-biography > p + p { margin-top: .6rem; }
 @media (max-width: 640px) { .membership-grid { grid-template-columns: 1fr; } }
 
 .award-grid article { padding: 1rem 1.2rem; }
