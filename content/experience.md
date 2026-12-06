@@ -18,8 +18,8 @@ sections:
       title: Professional Memberships & Registration
       text: |
         <div class="membership-grid">
-        <article><img class="membership-logo" src="/media/institutions/iesl-logo.jpg" alt="IESL logo"><div><h3>Associate Member</h3><p><a href="https://iesl.lk/">The Institution of Engineers, Sri Lanka (IESL)</a></p><p>Membership number: <strong>AM-35368</strong></p></div></article>
-        <article><img class="membership-logo" src="/media/institutions/ecsl-logo.png" alt="ECSL logo"><div><h3>Registered Associate Engineer</h3><p><a href="https://ecsl.gov.lk/">Engineering Council, Sri Lanka (ECSL)</a></p><p>Registration number: <strong>221541</strong></p><small>Issued 1 December 2026 · Valid until 31 December 2026</small><p><a class="compact-document-link" href="/uploads/ecsl-associate-engineer-certificate.pdf" target="_blank" rel="noopener">View Certificate ↗</a></p></div></article>
+        <article><img class="membership-logo" src="/media/institutions/iesl-logo-approved.png" alt="IESL logo"><div><h3>Associate Member</h3><p><a href="https://iesl.lk/">The Institution of Engineers, Sri Lanka (IESL)</a></p><p>Membership number: <strong>AM-35368</strong></p></div></article>
+        <article><img class="membership-logo" src="/media/institutions/ecsl-logo.png" alt="ECSL logo"><div><h3>Registered Associate Engineer</h3><p><a href="https://ecsl.gov.lk/">Engineering Council, Sri Lanka (ECSL)</a></p><p>Registration number: <strong>221541</strong></p><p><a class="compact-document-link" href="/uploads/ecsl-associate-engineer-certificate.pdf" target="_blank" rel="noopener">View Certificate ↗</a></p></div></article>
         </div>
     design: {columns: "1"}
   - block: markdown
