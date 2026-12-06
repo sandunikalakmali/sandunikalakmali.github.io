@@ -114,12 +114,12 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   copyright:
     # Copyright notice - supports {year}, {name}, {license} placeholders
-    notice: "© {year} {name}. This work is licensed under {license}"
+    notice: "© {year} {name} · {license}"
     license:
-      type: cc # cc | custom
-      allow_derivatives: false
-      share_alike: true
-      allow_commercial: false
+      # Render the existing CC license as a text link instead of a row of icons.
+      type: custom
+      label: "CC BY-NC-ND 4.0"
+      url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
 
   # ────────────────────────────────────────────────────────────────────────────
   # SEO
